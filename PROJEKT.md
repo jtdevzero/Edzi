@@ -30,14 +30,15 @@ A repó részei:
 
 ## Hátralévő lépések
 
-1. **Fontos hiba – élesítési kapu:** a `deploy-web.yml` csak `npm test`-et futtat élesítés előtt; vegye át a PR-CI ellenőrzéseit (build + Playwright smoke), vagy csak sikeres CI után fusson.
-2. **Kiadást blokkoló – függőségi biztonság:** npm audit magas/közepes jelzéseinek triage-e és javítása (#2 issue), egy PR-ben.
-3. **Kiadást blokkoló – billentyűzetes navigáció:** asztali böngészőben látható fókusz és Tab/Enter használhatóság a fő úton (onboarding, naplózás, alsó menü).
-4. **Fontos hiba – független QA alapfelmérés javításai:** az első teljes QA (mobil/asztal, konzol, tárolás) hibalistájának legsúlyosabb pontja.
-5. **Csiszolás – képek felbontása:** a `mobile/assets/art/*.jpg` képek nagyon kis felbontásúak (110–205px szélesek), teljes szélességre nyújtva elmosódnak; nagyobb felbontású változat vagy vektoros elem.
-6. **Csiszolás – README rendbetétele:** a cím még „Anime Fitness”, a „Következő ütemek” szakasz elavult, az ütemleírások egymásra torlódnak; rövid, aktuális README.
-7. **Döntés után – `backend/` mappa sorsa:** archiválás/eltávolítás vagy megtartás (❓ JT döntése), mert az élő app nem használja.
-8. **Döntés után – felhős funkciók aktiválása** (#7, #9): csak JT döntése és élő adatvédelmi/jogosultsági teszt után.
+1. **Fontos hiba – piros PR-CI:** az `expo-doctor@latest` 9 lemaradt Expo SDK 58-csomagot jelez (pl. `expo` 58.0.16 → ~58.1.1, `react-native` 0.88.0 → 0.88.1), ezért minden PR `validate` jobja piros. Javítás: `cd mobile && npx expo install --fix`, majd teszt, build és smoke (függőség- és lockfile-változás, ezért jóváhagyással megy).
+2. **Fontos hiba – élesítési kapu:** a `deploy-web.yml` csak `npm test`-et futtat élesítés előtt; vegye át a PR-CI ellenőrzéseit (build + Playwright smoke), vagy csak sikeres CI után fusson.
+3. **Kiadást blokkoló – függőségi biztonság:** npm audit magas/közepes jelzéseinek triage-e és javítása (#2 issue), egy PR-ben.
+4. **Kiadást blokkoló – billentyűzetes navigáció:** asztali böngészőben látható fókusz és Tab/Enter használhatóság a fő úton (onboarding, naplózás, alsó menü).
+5. **Fontos hiba – független QA alapfelmérés javításai:** az első teljes QA (mobil/asztal, konzol, tárolás) hibalistájának legsúlyosabb pontja.
+6. **Csiszolás – képek felbontása:** a `mobile/assets/art/*.jpg` képek nagyon kis felbontásúak (110–205px szélesek), teljes szélességre nyújtva elmosódnak; nagyobb felbontású változat vagy vektoros elem.
+7. **Csiszolás – README rendbetétele:** a cím még „Anime Fitness”, a „Következő ütemek” szakasz elavult, az ütemleírások egymásra torlódnak; rövid, aktuális README.
+8. **Döntés után – `backend/` mappa sorsa:** archiválás/eltávolítás vagy megtartás (❓ JT döntése), mert az élő app nem használja.
+9. **Döntés után – felhős funkciók aktiválása** (#7, #9): csak JT döntése és élő adatvédelmi/jogosultsági teszt után.
 
 ## Ismert hibák
 
