@@ -51,7 +51,7 @@ Még nincs független QA; a kódátnézés alapján:
 
 ## Utolsó QA-ítélet
 
-Folyamatban – a 2026-12-08-i független QA eredménye a PR-kommentben lesz.
+2026-12-08 – **Élesíthető** (a PROJEKT.md-PR, csak dokumentáció). Az app állapota: az app betölt 0 konzolhibával, build és teszt zöld, fő onboarding-út és tárolás rendben; kritikus/fontos új hiba nincs, apró: fókusz Enter után elvész, félrevezető üzenet letiltott tárolónál, 8–10 px díszítő címkék. Részletek: a PR #13 QA-kommentje.
 
 ## Mentett adatok formátuma
 
